@@ -1,0 +1,6 @@
+Wavira brand colours (sampled from the supplied logo sheet)
+Lime     #BEF631
+Green    #50BA42
+Teal     #1DB0A8
+Indigo   #5054CF
+Ink      #0C141D

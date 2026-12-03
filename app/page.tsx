@@ -45,6 +45,7 @@ export default function Home() {
 
     <section className="hero section-pad" id="top">
       <div className="hero-bg" /><div className="hero-copy reveal">
+        <img className="hero-brand-icon" src="/assets/brand/wavira-icon.svg" alt="" aria-hidden="true" />
         <p className="eyebrow">Wavira — AI engineering + research</p>
         <h1>Engineering intelligence<br /><em>into the real world.</em></h1>
         <p className="lede">We research, engineer, evaluate, and build intelligent systems and proprietary AI technology.</p>

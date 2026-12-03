@@ -13,7 +13,7 @@ export function SiteNav() {
   }, [])
 
   return <header className={scrolled ? 'nav scrolled' : 'nav'}>
-    <a className="logo" href="/">Wavira<span className="logo-dot">·</span></a>
+    <a className="logo" href="/" aria-label="Wavira home"><img src="/assets/brand/wavira-wordmark-white.svg" alt="Wavira" /></a>
     <nav className={menu ? 'nav-links open' : 'nav-links'}>
       <a href="/#platform">What we do</a><a href="/sautra">Sautra Voice</a><a href="/research">Research</a><a href="/about">About</a>
       <a className="nav-cta" href="/#contact">Work with us <span className="arrow-icon" aria-hidden="true" /></a>
@@ -25,7 +25,7 @@ export function SiteNav() {
 export function SiteFooter() {
   return <footer className="footer section-pad">
     <div className="footer-top">
-      <a className="logo" href="/">Wavira<span className="logo-dot">·</span></a>
+      <a className="logo" href="/" aria-label="Wavira home"><img src="/assets/brand/wavira-wordmark-white.svg" alt="Wavira" /></a>
       <div className="footer-motto"><p>Intelligence grounded<br />in reality.</p></div>
       <nav className="footer-links" aria-label="Footer navigation">
         <a href="/#platform">What we do</a><a href="/sautra">Sautra Voice</a><a href="/research">Research</a><a href="/about">About</a><a href="/#contact">Contact</a>
