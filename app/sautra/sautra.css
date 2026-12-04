@@ -1,0 +1,196 @@
+/* Sautra Voice page — scoped to .svp. Palette from public/assets/brand/sautra/sautra-colours.txt */
+.svp{--s-ink:#0b0d12;--s-violet:#7667ff;--s-purple:#9b8cff;--s-lav:#c8c1ff;--s-white:#f8f9f7;--s-lime:#c7ff3d;--s-line:rgba(200,193,255,.14);--s-panel:#10111c;background:var(--s-ink);color:var(--s-white);overflow-x:clip}
+.svp h2{letter-spacing:-.075em}
+.svp h2 em{color:var(--s-purple)}
+.svp-kicker{margin:0;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--s-purple)}
+.svp-split{display:grid;grid-template-columns:1.1fr .9fr;gap:8%;align-items:end}
+.svp-split h2{margin:1.2rem 0 0;font-size:clamp(2.8rem,5.4vw,5.6rem)}
+.svp-split>p{margin:0;max-width:460px;font-size:1rem;line-height:1.7;color:#b7b9c9}
+
+/* Buttons */
+.svp-actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.4rem}
+.svp-btn{display:inline-flex;align-items:center;padding:16px 22px;font-size:12px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;border-radius:999px;transition:transform .25s,background .25s,border-color .25s,box-shadow .25s}
+.svp-btn:hover{transform:translateY(-2px)}
+.svp-btn:hover .arrow-icon{transform:translateX(4px)}
+.svp-btn-lime{background:var(--s-lime);color:var(--s-ink);box-shadow:0 0 0 0 rgba(199,255,61,.4);animation:svpPulse 2.8s ease-out infinite}
+.svp-btn-ghost{border:1px solid rgba(200,193,255,.35);color:var(--s-white)}
+.svp-btn-ghost:hover{border-color:var(--s-purple);background:rgba(118,103,255,.12)}
+
+/* 1 — Hero */
+.svp-hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:4%;padding-top:9rem;overflow:hidden}
+.svp-hero-glow{position:absolute;inset:0;background:radial-gradient(ellipse 55% 60% at 75% 50%,rgba(118,103,255,.28),transparent 70%),radial-gradient(ellipse 40% 40% at 10% 90%,rgba(155,140,255,.12),transparent 70%);pointer-events:none}
+.svp-hero-glow:after{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(200,193,255,.16) 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(ellipse 60% 70% at 70% 50%,#000,transparent 75%)}
+.svp-hero-copy{position:relative;z-index:2}
+.svp-eyebrow{display:inline-flex;align-items:center;gap:.7rem;margin:0;padding:.45rem .9rem .45rem .5rem;border:1px solid var(--s-line);border-radius:999px;background:rgba(118,103,255,.08);font-size:12px;font-weight:600;letter-spacing:.02em}
+.svp-eyebrow img{width:20px;height:auto}
+.svp-eyebrow span{color:var(--s-purple);font-weight:500}
+.svp-hero h1{font-size:clamp(3.4rem,7vw,7.6rem);line-height:.96;letter-spacing:-.085em;font-weight:600;margin:1.8rem 0 1.8rem}
+.svp-hero h1 em{font-style:normal;font-weight:400;background:linear-gradient(90deg,var(--s-violet),var(--s-lav),var(--s-purple),var(--s-violet));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:svpShimmer 8s linear infinite}
+.svp-lede{max-width:520px;margin:0;font-size:1.15rem;line-height:1.65;color:#c3c5d4}
+.svp-hero-note{display:flex;align-items:center;gap:.6rem;margin:1.6rem 0 0;font-size:.82rem;color:#9a9db3}
+.svp-hero-note i{width:7px;height:7px;border-radius:50%;background:var(--s-lime);box-shadow:0 0 10px var(--s-lime);animation:svpBlink 1.6s ease-in-out infinite alternate}
+
+/* Emblem: S mark with sound ripples, orbit, floating greeting chips */
+.svp-emblem{position:relative;z-index:1;justify-self:center;width:min(42vw,520px);aspect-ratio:1;display:grid;place-items:center}
+.svp-ring{position:absolute;inset:30%;border:1px solid rgba(155,140,255,.55);border-radius:50%;animation:svpRipple 4.8s cubic-bezier(.2,.6,.3,1) infinite}
+.svp-ring.r2{animation-delay:1.2s}.svp-ring.r3{animation-delay:2.4s}.svp-ring.r4{animation-delay:3.6s}
+.svp-orbit{position:absolute;inset:0;width:100%;height:100%;animation:svpSpin 60s linear infinite}
+.svp-orbit circle{fill:none;stroke:rgba(200,193,255,.22);stroke-width:1;stroke-dasharray:2 7}
+.svp-emblem-core{position:relative;width:34%;aspect-ratio:1;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 35% 30%,#1c1a3d,#0d0e1a 70%);border:1px solid rgba(155,140,255,.5);box-shadow:0 0 80px rgba(118,103,255,.45),inset 0 0 30px rgba(118,103,255,.25);animation:svpBreathe 4.8s ease-in-out infinite}
+.svp-emblem-core img{width:46%;height:auto;filter:drop-shadow(0 0 14px rgba(118,103,255,.7))}
+.svp-chip{position:absolute;padding:.5rem .85rem;border-radius:999px;border:1px solid rgba(200,193,255,.28);background:rgba(16,17,28,.82);backdrop-filter:blur(8px);font-size:.9rem;font-weight:500;color:var(--s-lav);box-shadow:0 10px 30px rgba(0,0,0,.35);animation:svpFloat 6s ease-in-out infinite alternate}
+.svp-chip:before{content:'';display:inline-block;width:6px;height:6px;margin-right:.5rem;border-radius:50%;background:var(--s-lime);vertical-align:middle}
+.svp-chip.c1{top:12%;left:4%}.svp-chip.c2{top:20%;right:0;animation-delay:-2s}.svp-chip.c3{bottom:18%;left:0;animation-delay:-4s}.svp-chip.c4{bottom:9%;right:10%;animation-delay:-1s}
+.svp-emblem-wave{position:absolute;bottom:-2%;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:4px;height:46px}
+.svp-emblem-wave i{width:3px;height:100%;border-radius:2px;background:linear-gradient(var(--s-lav),var(--s-violet));animation:svpBar 1.2s ease-in-out infinite alternate;transform:scaleY(.25)}
+
+/* Greeting marquee */
+.svp-marquee{position:relative;border-top:1px solid var(--s-line);border-bottom:1px solid var(--s-line);background:#0e0f19;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.svp-marquee-track{display:flex;width:max-content;animation:svpMarquee 55s linear infinite}
+.svp-marquee:hover .svp-marquee-track{animation-play-state:paused}
+.svp-marquee ul{display:flex;list-style:none;margin:0;padding:0}
+.svp-marquee li{display:flex;align-items:baseline;gap:.7rem;padding:1.5rem 2.4rem;border-right:1px solid var(--s-line);white-space:nowrap}
+.svp-marquee b{font-size:1.6rem;font-weight:500;letter-spacing:-.03em}
+.svp-marquee li:nth-child(3n+1) b{color:var(--s-purple)}
+.svp-marquee span{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#80839a}
+
+/* 2 — Why Africa first: stats */
+.svp-why{background:radial-gradient(ellipse 50% 60% at 100% 0%,rgba(118,103,255,.12),transparent 70%)}
+.svp-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:4.5rem;background:var(--s-line);border:1px solid var(--s-line)}
+.svp-stat{display:flex;flex-direction:column;padding:2rem 1.6rem 1.6rem;background:var(--s-ink);opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1),background .3s;transition-delay:calc(var(--i) * 110ms)}
+.svp-stats.is-seen .svp-stat{opacity:1;transform:none}
+.svp-stat:hover{background:#12132a}
+.svp-stat strong{display:block;font-size:clamp(3rem,5vw,4.8rem);line-height:1;font-weight:600;letter-spacing:-.07em;font-variant-numeric:tabular-nums;background:linear-gradient(180deg,var(--s-white) 30%,var(--s-lav));-webkit-background-clip:text;background-clip:text;color:transparent}
+.svp-stat h3{margin:1rem 0 .7rem;font-size:1.05rem;font-weight:600;letter-spacing:-.02em;color:var(--s-purple)}
+.svp-stat p{margin:0;font-size:.84rem;line-height:1.6;color:#a3a6ba}
+.svp-stat a{margin-top:auto;padding-top:1.4rem;font-size:11px;color:#7c7f96;text-decoration:underline;text-decoration-color:rgba(200,193,255,.25);text-underline-offset:3px}
+.svp-stat a:hover{color:var(--s-lav)}
+.svp-footnote{margin:1.2rem 0 0;font-size:11px;color:#7c7f96}
+.svp-footnote a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(200,193,255,.25)}
+
+/* 3 — What we're doing */
+.svp-commit{background:linear-gradient(180deg,var(--s-ink),#0f0f1d)}
+.svp-commit-list{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;list-style:none;margin:4.5rem 0 0;padding:0}
+.svp-commit-list li{position:relative;display:flex;flex-direction:column;padding:1.6rem 1.4rem 1.4rem;min-height:300px;border:1px solid var(--s-line);border-radius:18px;background:linear-gradient(180deg,rgba(118,103,255,.07),rgba(118,103,255,0) 60%);overflow:hidden;transition:border-color .3s,transform .35s cubic-bezier(.2,.7,.2,1)}
+.svp-commit-list li:hover{border-color:rgba(155,140,255,.55);transform:translateY(-4px)}
+.svp-commit-num{font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--s-lime)}
+.svp-commit-list h3{margin:2.6rem 0 .8rem;font-size:1.25rem;line-height:1.12;letter-spacing:-.04em;font-weight:600}
+.svp-commit-list p{margin:0;font-size:.84rem;line-height:1.6;color:#a3a6ba}
+.svp-commit-wave{display:flex;align-items:flex-end;gap:4px;height:22px;margin-top:auto;padding-top:1.4rem;box-sizing:content-box}
+.svp-commit-wave i{width:4px;height:100%;border-radius:2px;background:var(--s-violet);opacity:.55;transform:scaleY(.3);transform-origin:bottom;transition:transform .4s}
+.svp-commit-list li:hover .svp-commit-wave i{animation:svpBar .7s ease-in-out infinite alternate;opacity:.9}
+.svp-commit-wave i:nth-child(2){animation-delay:-.2s!important}.svp-commit-wave i:nth-child(3){animation-delay:-.4s!important}.svp-commit-wave i:nth-child(4){animation-delay:-.1s!important}.svp-commit-wave i:nth-child(5){animation-delay:-.3s!important}
+
+/* 4 — Product (showcase styles live in globals.css under sv-*) */
+.svp .sv-product{background:radial-gradient(ellipse 60% 70% at 0% 100%,rgba(118,103,255,.16),transparent 70%),#0d0e1a;border-top:1px solid rgba(118,103,255,.35);border-bottom:1px solid rgba(118,103,255,.2)}
+.svp .sv-product-head h2{font-size:clamp(2.8rem,5.4vw,5.6rem)}
+.svp .sv-product-head h2 em{color:var(--s-purple)}
+.svp .sv-show{border-radius:22px;background:radial-gradient(ellipse at 85% 10%,rgba(118,103,255,.22),transparent 55%),linear-gradient(140deg,#15143a 0%,#0e0f20 55%,#0b0d12 100%)}
+.svp .sv-console,.svp .sv-systems{border-radius:14px;overflow:hidden}
+.svp .sv-button{border-radius:999px}
+
+/* 5 — Quotes */
+.svp-voices{position:relative;overflow:hidden;background:radial-gradient(ellipse 50% 70% at 50% 50%,rgba(118,103,255,.14),transparent 70%)}
+.svp-quotes{position:relative;max-width:1080px;margin:3rem auto 0;text-align:center}
+.svp-quote-mark{display:block;height:.6em;font-size:clamp(7rem,12vw,11rem);line-height:1;font-weight:600;color:var(--s-violet);opacity:.9}
+.svp-quote{margin:0;min-height:clamp(260px,26vw,320px);display:flex;flex-direction:column;justify-content:center;animation:svpQuoteIn .8s cubic-bezier(.2,.7,.2,1) both}
+.svp-quote blockquote{margin:0}
+.svp-quote p{margin:0 auto;max-width:960px;font-size:clamp(1.6rem,3.1vw,2.9rem);line-height:1.18;letter-spacing:-.045em;font-weight:500}
+.svp-quote figcaption{display:flex;flex-direction:column;gap:.3rem;margin-top:2rem;font-size:.9rem}
+.svp-quote figcaption b{font-size:1rem;font-weight:600;color:var(--s-lav)}
+.svp-quote figcaption span{color:#a3a6ba}
+.svp-quote cite{font-style:italic;font-size:.8rem;color:#7c7f96}
+.svp-quote-nav{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;max-width:820px;margin:3rem auto 0}
+.svp-quote-nav button{position:relative;padding:1rem 0 0;background:none;border:0;color:#7c7f96;font:inherit;font-size:12px;text-align:left;cursor:pointer;transition:color .25s}
+.svp-quote-nav button:before{content:'';position:absolute;left:0;right:0;top:0;height:2px;background:var(--s-line)}
+.svp-quote-nav button i{position:absolute;left:0;right:0;top:0;height:2px;background:var(--s-purple);transform:scaleX(0);transform-origin:left;z-index:1}
+.svp-quote-nav button.is-active{color:var(--s-white)}
+.svp-quote-nav button.is-active i{transform:scaleX(1)}
+.svp-quotes.is-auto .svp-quote-nav button.is-active i{animation:svpFill var(--rotate-ms) linear forwards}
+.svp-quotes.is-auto:hover .svp-quote-nav button.is-active i,.svp-quotes.is-auto:focus-within .svp-quote-nav button.is-active i{animation-play-state:paused}
+.svp-quote-nav button:hover{color:var(--s-lav)}
+.svp-quote-nav button:focus-visible{outline:1px solid var(--s-purple);outline-offset:4px}
+
+/* 6 — In practice */
+.svp-uses{background:#0d0e1a}
+.svp-uses-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:4.5rem}
+.svp-use{display:flex;flex-direction:column;padding:1.6rem 1.4rem 1.5rem;min-height:290px;border-radius:18px;border:1px solid var(--s-line);background:var(--s-ink);transition:border-color .3s,background .3s}
+.svp-use:hover{border-color:rgba(155,140,255,.5);background:#111226}
+.svp-use-num{font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--s-purple)}
+.svp-use h3{margin:2rem 0 .5rem;font-size:1.6rem;letter-spacing:-.05em;font-weight:600}
+.svp-use-what{margin:0;font-size:.86rem;color:#a3a6ba}
+.svp-use-scene{display:flex;gap:.8rem;align-items:flex-start;margin-top:auto;padding:1rem;border-radius:14px 14px 14px 4px;background:rgba(118,103,255,.12);border:1px solid rgba(155,140,255,.22)}
+.svp-use-scene p{margin:0;font-size:.86rem;line-height:1.5;color:var(--s-lav)}
+.svp-use-bubble{flex:0 0 auto;display:flex;align-items:center;gap:3px;height:18px;margin-top:1px}
+.svp-use-bubble i{width:3px;height:100%;border-radius:2px;background:var(--s-lime);transform:scaleY(.35);animation:svpBar .9s ease-in-out infinite alternate}
+.svp-use-bubble i:nth-child(2){animation-delay:-.3s}.svp-use-bubble i:nth-child(3){animation-delay:-.6s}
+
+/* 7 — Waitlist */
+.svp-waitlist{position:relative;display:grid;grid-template-columns:1fr minmax(320px,520px);gap:6%;align-items:center;overflow:hidden;background:#0b0c16;border-top:1px solid rgba(118,103,255,.35)}
+.svp-waitlist-glow{position:absolute;width:900px;height:900px;left:-300px;top:-200px;border-radius:50%;background:radial-gradient(circle,rgba(118,103,255,.32),transparent 60%);filter:blur(10px);animation:svpDrift 14s ease-in-out infinite alternate;pointer-events:none}
+.svp-waitlist>*:not(.svp-waitlist-glow){position:relative}
+.svp-waitlist h2{margin:1.2rem 0 1.4rem;font-size:clamp(2.8rem,5.2vw,5.4rem)}
+.svp-waitlist-copy>p:not(.svp-kicker){max-width:520px;margin:0;font-size:1rem;line-height:1.7;color:#b7b9c9}
+.svp-perks{list-style:none;margin:2rem 0 0;padding:0;display:grid;gap:.8rem}
+.svp-perks li{display:flex;gap:.8rem;align-items:center;font-size:.95rem}
+.svp-perks li:before{content:'';flex:0 0 18px;height:18px;border-radius:50%;background:var(--s-lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%230b0d12' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.svp-form{display:grid;gap:1rem;padding:2rem;border-radius:22px;border:1px solid rgba(155,140,255,.35);background:linear-gradient(160deg,rgba(26,24,60,.9),rgba(14,15,28,.95));box-shadow:0 40px 100px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.02) inset;backdrop-filter:blur(10px)}
+.svp-field-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.svp-field{display:grid;gap:.45rem}
+.svp-field>span{font-size:12px;font-weight:600;color:var(--s-lav)}
+.svp-field b{color:var(--s-lime);font-weight:600}
+.svp-field input,.svp-field select{width:100%;padding:.85rem 1rem;border-radius:12px;border:1px solid rgba(200,193,255,.2);background:rgba(11,13,18,.7);color:var(--s-white);font:inherit;font-size:.92rem;transition:border-color .2s,box-shadow .2s;appearance:none}
+.svp-field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%239b8cff' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;background-size:14px}
+.svp-field select:invalid,.svp-field input::placeholder{color:#6f7290}
+.svp-field option{background:#12132a;color:var(--s-white)}
+.svp-field input:focus,.svp-field select:focus{outline:0;border-color:var(--s-purple);box-shadow:0 0 0 4px rgba(118,103,255,.2)}
+.svp-submit{display:inline-flex;justify-content:center;align-items:center;margin-top:.4rem;padding:17px 22px;border:0;border-radius:999px;background:var(--s-lime);color:var(--s-ink);font:inherit;font-size:13px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.svp-submit:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(199,255,61,.25)}
+.svp-submit:hover .arrow-icon{transform:translateX(4px)}
+.svp-submit:disabled{opacity:.7;cursor:progress}
+.svp-form-note,.svp-form-error{margin:0;font-size:11px;color:#7c7f96;text-align:center}
+.svp-form-error{color:#ffb4b4}
+.svp-form-done{text-align:center;justify-items:center;padding:3rem 2rem;animation:svpQuoteIn .7s cubic-bezier(.2,.7,.2,1) both}
+.svp-form-done h3{margin:1.2rem 0 .3rem;font-size:2rem;letter-spacing:-.05em}
+.svp-form-done p{margin:0;max-width:340px;font-size:.92rem;line-height:1.6;color:#b7b9c9}
+.svp-done-mark{position:relative;width:64px;height:64px;display:grid;place-items:center}
+.svp-done-mark i{position:absolute;inset:0;border-radius:50%;border:1px solid var(--s-lime);animation:svpRipple 2.4s ease-out infinite}
+.svp-done-mark i:nth-child(2){animation-delay:.8s}.svp-done-mark i:nth-child(3){animation-delay:1.6s}
+.svp-done-mark:after{content:'';width:22px;height:12px;border-left:3px solid var(--s-lime);border-bottom:3px solid var(--s-lime);transform:rotate(-45deg) translate(2px,-3px)}
+
+/* Keyframes */
+@keyframes svpRipple{0%{transform:scale(.9);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+@keyframes svpSpin{to{transform:rotate(360deg)}}
+@keyframes svpBreathe{50%{box-shadow:0 0 120px rgba(118,103,255,.6),inset 0 0 40px rgba(118,103,255,.35)}}
+@keyframes svpFloat{from{transform:translateY(-8px)}to{transform:translateY(8px)}}
+@keyframes svpBar{to{transform:scaleY(1)}}
+@keyframes svpMarquee{to{transform:translateX(-50%)}}
+@keyframes svpShimmer{to{background-position:300% 0}}
+@keyframes svpBlink{to{opacity:.3}}
+@keyframes svpPulse{0%{box-shadow:0 0 0 0 rgba(199,255,61,.45)}70%,100%{box-shadow:0 0 0 16px rgba(199,255,61,0)}}
+@keyframes svpFill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes svpQuoteIn{from{opacity:0;transform:translateY(16px);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+@keyframes svpDrift{to{transform:translate(260px,120px)}}
+
+/* Responsive */
+@media(max-width:1100px){.svp-commit-list{grid-template-columns:repeat(3,1fr)}.svp-stats,.svp-uses-grid{grid-template-columns:1fr 1fr}.svp-waitlist{grid-template-columns:1fr}}
+@media(max-width:800px){
+  .svp-hero{grid-template-columns:1fr;min-height:0;padding-top:7.5rem;gap:3rem}
+  .svp-emblem{width:min(88vw,380px)}
+  .svp-chip{font-size:.78rem;padding:.4rem .7rem}
+  .svp-split{grid-template-columns:1fr;gap:1.6rem}
+  .svp-commit-list{grid-template-columns:1fr 1fr;margin-top:3rem}
+  .svp-commit-list li{min-height:0}
+  .svp-commit-list h3{margin-top:1.6rem}
+  .svp-stats{margin-top:3rem}
+  .svp-uses-grid{margin-top:3rem}
+  .svp-quote-nav{grid-template-columns:1fr 1fr}
+  .svp-marquee li{padding:1.1rem 1.6rem}.svp-marquee b{font-size:1.25rem}
+}
+@media(max-width:560px){.svp-stats,.svp-uses-grid,.svp-commit-list,.svp-field-row{grid-template-columns:1fr}.svp-form{padding:1.4rem}.svp-use{min-height:0}.svp-use-scene{margin-top:1.4rem}.svp-actions .svp-btn{flex:1 1 100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){
+  .svp *,.svp *:before,.svp *:after{animation:none!important}
+  .svp-stat{opacity:1;transform:none;transition:none}
+  .svp-ring{opacity:.35}.svp-ring.r2{transform:scale(1.4);opacity:.2}.svp-ring.r3{transform:scale(1.8);opacity:.12}.svp-ring.r4{display:none}
+}
+.svp-form-done a{color:var(--s-lime);text-decoration:underline;text-underline-offset:3px}

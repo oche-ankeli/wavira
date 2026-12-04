@@ -1,0 +1,7 @@
+Sautra palette
+Sautra Ink      #0B0D12
+Sautra Violet   #7667FF
+Electric Purple #9B8CFF
+Soft Lavender   #C8C1FF
+Sautra White    #F8F9F7
+Signal Lime     #C7FF3D
