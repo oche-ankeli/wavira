@@ -57,8 +57,8 @@ export default function WorkWithUsSection() {
 
       <div className="wwu-unsure" data-aos="fade-up">
         <figure>
-          <img src="/assets/images/stock/gpu-closeup.jpg" alt="Close-up of a graphics card’s cooling fans" loading="lazy" />
-          <figcaption>Photo: Keijiro Takahashi, CC0</figcaption>
+          <img src="/assets/images/home/wavira-workshop.jpg" alt="African professionals learning and working on laptops in a workshop" loading="lazy" />
+          <figcaption>Photo: Jep Gambardella / Pexels</figcaption>
         </figure>
         <div>
           <h3>Not sure where your problem fits?</h3>
